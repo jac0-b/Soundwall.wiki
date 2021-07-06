@@ -19,7 +19,7 @@ For AlbumPaper to know what song you're playing it needs to connect to the appro
 
 6. You will be redirected to `http://localhost:8080/`. An _Authorisation Successful_ page should appear.
 
-**[Notice] Some users have not been shown the _Authorisation Successful_ page and have found _This site can’t be reached_ instead. It is likely that the authorisation did work without a success page and after a restart the program will work. Optionally you can check the directory of the app (Program Files (x86) by default) to check a `.cache` file was created.** If you still experience issues after a restart please create an issue.
+**[Notice] Some users have not been shown the _Authorisation Successful_ page and have found _This site can’t be reached_ instead. It is likely that the authorisation did work without a success page and after a restart the program will work. If you still experience issues after a restart please create an issue.**
 
 # Last.fm
 
