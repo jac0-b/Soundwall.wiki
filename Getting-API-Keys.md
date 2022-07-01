@@ -15,12 +15,12 @@
 
 <img src = https://github.com/jac0b-w/AlbumPaper/blob/master/readme_images/image3.png width=700>
 
-#### 5. Your browser should open to the account.spotify.com Authorization page.
+#### 5. Your browser should open to the account.spotify.com Authorization page and press _Save_.
 
 #### 6. Sign into your account and press **AGREE**
 
 #### 7. You will be redirected to `http://localhost:8080/`. An _Authorisation Successful_ page should appear.
-**[Notice] Some users have not been shown the _Authorisation Successful_ page and have found _This site can’t be reached_ instead. Try opening the app again and failing that restart your system. If you still experience issues after a restart please create an issue.**
+**[Troubleshooting] Some users have not been shown the _Authorisation Successful_ page and have found _This site can’t be reached_ instead. Try quitting the app and opening it again and failing that restart your system. If you still experience issues after a restart please create an issue.**
 
 # Last.fm
 
@@ -30,4 +30,4 @@
 
 #### 2. Press **Submit** and add the API Key to the AlbumPaper settings you do __not__ need the shared secret key.
 
-#### 3. Add your last.fm username to the AlbumPaper settings.
+#### 3. Add your last.fm username to the AlbumPaper settings and press _Save_.
