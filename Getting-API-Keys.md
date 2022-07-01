@@ -1,4 +1,4 @@
-#### For AlbumPaper to know what song you're playing it needs to connect to the appropriate API using your API keys. This will guide you how to get these keys for Spotify and Last.fm. Spotify is recommended as the album art quality is often better but Last.fm is easier to setup.
+#### For AlbumPaper to know what song you're playing it needs to connect to the appropriate API using your API keys. This page will guide you through the process of obtaining these keys for Spotify and Last.fm. Spotify is recommended as the album art quality is often better but Last.fm is a little easier to setup.
 
 # Spotify
 #### 1. Head over to the [Spotify developer dashboard](https://developer.spotify.com/dashboard/login) and create a non-commercial app, call it whatever you like, select any use case and give it a description.
