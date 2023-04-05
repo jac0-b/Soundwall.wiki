@@ -28,6 +28,6 @@
 
 <img src = https://github.com/jac0b-w/AlbumPaper/blob/master/readme_images/image4.png width=500>
 
-#### 2. Press **Submit** and add the API Key to the AlbumPaper settings you do __not__ need the shared secret key.
+#### 2. Press **Submit** and add the API Key to the AlbumPaper settings you DO NOT need the shared secret key.
 
 #### 3. Add your last.fm username to the AlbumPaper settings and press _Save_.
