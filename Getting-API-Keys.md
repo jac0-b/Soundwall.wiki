@@ -23,7 +23,7 @@
 
 #### 1. Create a new API account [here](https://www.last.fm/api/account/create) enter an email and an application name a callback URI is __not__ required.
 
-<img src = https://github.com/jac0b-w/AlbumPaper/blob/master/readme_images/image4.png width=500>
+<img src = https://github.com/jac0b-w/AlbumPaper/blob/master/readme_images/image4.png width=700>
 
 #### 2. Press **Submit** and add the API Key to the AlbumPaper settings you DO NOT need the shared secret key.
 
