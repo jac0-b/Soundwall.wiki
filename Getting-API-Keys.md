@@ -1,7 +1,10 @@
 For AlbumPaper to know what song you're playing it needs to connect to the appropriate API using your API keys. This page will guide you through the process of obtaining these keys for Spotify and Last.fm. Spotify is recommended as the album art quality is often better but Last.fm is a little easier to setup.
 
 # Spotify
+### Spotify now requires a premium account to create API keys. If you have a free account use Last.fm instead.
 <img src = https://github.com/user-attachments/assets/863527ea-83ca-4f8b-ad93-6b539089ec02 width=700>
+
+
 
 1. Head over to the [Spotify developer dashboard](https://developer.spotify.com/dashboard/login) and press _Create app_. Call it whatever you like and add a description.
 
